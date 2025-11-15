@@ -2,12 +2,19 @@
   "name": "node_js_tutorials",
   "version": "1.0.0",
   "description": "",
+  "homepage": "https://github.com/muhammadazan-code/Node-Js-Tutorial#readme",
+  "bugs": {
+    "url": "https://github.com/muhammadazan-code/Node-Js-Tutorial/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muhammadazan-code/Node-Js-Tutorial.git"
+  },
   "license": "ISC",
   "author": "",
   "type": "commonjs",
-  "main": "hello_world.js",
-  "scripts": { 
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node hello_world.js"
+  "main": "index.js",
+  "scripts": {
+    "start": "node index"
   }
 }
