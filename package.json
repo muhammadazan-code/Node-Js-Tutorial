@@ -1,0 +1,13 @@
+{
+  "name": "node_js_tutorials",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "hello_world.js",
+  "scripts": { 
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node hello_world.js"
+  }
+}
