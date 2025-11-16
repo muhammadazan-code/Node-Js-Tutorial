@@ -5,14 +5,14 @@ const url = require("url");
 // Web server bna dy ga neechy wali line
 const myServer = http.createServer((req, res) => {
     if (req.url === "/favicon.ico") return res.end();
-    const log = `${Date.now()}:${req.url} New Req Received.\n`
+    const log = `\n${Date.now()}:${req.method} ${req.url} New Req Received.`
     const myUrl = url.parse(req.url, true);
     console.log(myUrl);
     
     fs.appendFile("Log.txt", log, (error, data) =>{
         switch (myUrl.pathname) {
             case "/":
-                res.end("I am Software Engineer");
+                if (req.method === "GET") res.end("Home Page");
                 break;
             case "/about":
                 const username = myUrl.query.myName;
@@ -25,6 +25,14 @@ const myServer = http.createServer((req, res) => {
                 const search = myUrl.query.search_query;
                 res.end(`Here are your result ${search}`);
                 break;
+                case "/signup":
+                    if (req.method === "GET") {
+                        res.end("This is sign up form");
+                    }else if(req.method === "POST"){
+                        // DB Query
+                        req.end("Success");
+                    }
+                    break;
             default:
                 res.end("404 not found");
                 break;
