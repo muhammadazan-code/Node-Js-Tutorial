@@ -1,7 +1,10 @@
 const http = require("http");
 const fs = require("fs");
+const url = require("url");
+
 // Web server bna dy ga neechy wali line
 const myServer = http.createServer((req, res) => {
+    if (req.url === "/favicon.ico") return res.end();
     // console.log("New request received.");
     // console.log(req.headers);
     // console.log(req);
