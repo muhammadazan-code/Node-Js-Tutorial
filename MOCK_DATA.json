@@ -41,8 +41,8 @@
     },
     {
         "id": 6,
-        "first_name": "Gard",
-        "last_name": "Elsley",
+        "first_name": "Nawaz",
+        "last_name": "Ahmed",
         "email": "gelsley5@google.nl",
         "gender": "Male",
         "job_title": "Environmental Specialist"
@@ -73,11 +73,11 @@
     },
     {
         "id": 10,
-        "first_name": "Maudie",
-        "last_name": "Reay",
-        "email": "mreay9@sbwire.com",
-        "gender": "Female",
-        "job_title": "Account Representative II"
+        "first_name": "Nawaz",
+        "last_name": "Jokhio",
+        "email": "nawaz@gmail.com",
+        "gender": "Male",
+        "job_title": "AI Engineer"
     },
     {
         "id": 11,
@@ -870,22 +870,6 @@
         "email": "cdarcy30@creativecommons.org",
         "gender": "Male",
         "job_title": "Junior Executive"
-    },
-    {
-        "id": 110,
-        "first_name": "Celine",
-        "last_name": "Berrey",
-        "email": "cberrey31@ask.com",
-        "gender": "Female",
-        "job_title": "Human Resources Assistant IV"
-    },
-    {
-        "id": 111,
-        "first_name": "Annmarie",
-        "last_name": "Rizzillo",
-        "email": "arizzillo32@dailymail.co.uk",
-        "gender": "Female",
-        "job_title": "Staff Accountant I"
     },
     {
         "id": 112,
@@ -7993,10 +7977,26 @@
     },
     {
         "id": 1000,
-        "first_name": "Sharla",
-        "last_name": "Barkway",
+        "first_name": "Shaheer",
+        "last_name": "Ahmed",
         "email": "sbarkwayrr@youtu.be",
         "gender": "Female",
         "job_title": "Technical Writer"
+    },
+    {
+        "id": 1001,
+        "first_name": "Azan",
+        "last_name": "Jokhio",
+        "email": "azanjokhio@gmail.com",
+        "gender": "Male",
+        "job_title": "Flutter App Developer"
+    },
+    {
+        "id": 1002,
+        "first_name": "Subhan",
+        "last_name": "Jokhio",
+        "email": "subhanjokhio@gmail.com",
+        "gender": "Male",
+        "job_title": "Flutter App Developer"
     }
 ]
