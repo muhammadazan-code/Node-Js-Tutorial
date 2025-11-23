@@ -6,6 +6,28 @@ const port = 8000;
 /// Middleware
 app.use(express.urlencoded({ extended: false }));
 
+app.use((req, resp, next) => {
+  // console.log(`Hello from Middleware 1`);
+  // req.myUserName = "Azan";
+  // console.log(`Request from Midlle ware 1 ${req.myUserName}`);
+
+  // return resp.json({ status: "Hello from Middleware 1" });
+  fs.appendFile(
+    "log.txt",
+    `\n${Date.now()}: ${req.method}: ${req.path}`,
+    (err, data) => {
+      next();
+    }
+  );
+});
+// app.use((req, resp, next) => {
+//   console.log(`Hello from Middleware 2`);
+//   console.log(`Request from Midlle ware 2 ${req.myUserName}`);
+//   req.creditNumber = "133";
+
+//   // return resp.json({ status: "Hello from Middleware 2" });
+//   next();
+// });
 //     return resp.json({ status: "Pending" });
 //   });
 
@@ -23,6 +45,7 @@ app.get("/webUsers", (req, res) => {
      .join("")}
    </ul>`;
   console.log("Request send from web browser.");
+  // console.log(`i AM IN wEB GET ROUTE ${req.myUserName}`);
 
   return res.send(html);
 });
@@ -33,6 +56,8 @@ app
   .get((req, res) => {
     /// Get the data
     console.log("Request send from mobile apps.");
+    // console.log(`i AM IN GET ROUTE ${req.myUserName}`);
+
     return res.json(users);
   })
   .post((req, resp) => {

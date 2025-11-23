@@ -1,0 +1,6 @@
+function now() { [native code] }: GET: /api/users
+1763881966845: GET: /api/users
+1763881971862: GET: /user/910
+1763881975575: GET: /webUsers
+1763881999896: POST: /api/users
+1763882026099: POST: /api/users
